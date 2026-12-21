@@ -124,12 +124,6 @@ A selection of projects across software development, algorithms and AI/ML. See m
 - Role-based platform for students, administrators and staff.
 - Supports campus issue reporting and resolution workflows.
 
-### 🌱 Agricultural Subsidy Leakage Detection
-**Machine Learning-Based Analysis**
-
-- Explores potential discrepancies in agricultural subsidy distribution.
-- Developed as part of a college hackathon.
-
 ### 🖥️ OS File System & Lock Synchronization Dashboard
 **Operating Systems Concepts Visualization**
 
@@ -145,16 +139,6 @@ A selection of projects across software development, algorithms and AI/ML. See m
     <img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-C69B3C?style=for-the-badge&logo=github&logoColor=black" alt="View all repositories" />
   </a>
 </div>
-
----
-
-## 📚 Navigation Log — What I'm Learning
-
-### Backend Engineering from First Principles
-
-I enjoy learning the fundamentals behind modern backend systems, not just the frameworks used to build them.
-
-[![Backend Engineering Playlist](https://img.shields.io/badge/▶%20Explore%20Backend%20Engineering%20Playlist-8B2635?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1)
 
 ---
 
