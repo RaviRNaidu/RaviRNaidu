@@ -172,7 +172,20 @@ I enjoy learning the fundamentals behind modern backend systems, not just the fr
 ## 🐍 My Contribution Journey
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/RaviRNaidu/RaviRNaidu/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/RaviRNaidu/RaviRNaidu/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/RaviRNaidu/RaviRNaidu/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="GitHub contribution snake"
+      src="https://raw.githubusercontent.com/RaviRNaidu/RaviRNaidu/output/github-contribution-grid-snake.svg"
+    />
+  </picture>
 </div>
 
 ---
