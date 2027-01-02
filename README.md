@@ -1,19 +1,42 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,45:35121D,75:8B2635,100:C69B3C&height=230&section=header&text=RAVI%20R.%20NAIDU&fontSize=48&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Navigating%20the%20Grand%20Line%20of%20Software%20Engineering&descSize=16&descAlignY=58&descColor=F5DFA0" width="100%" alt="Ravi R Naidu - Grand Line banner" />
+<a name="top"></a>
+<img src="./profile-art/Grand-Line.svg" width="100%" alt="Ravi R Naidu • Grand Line • Software Engineering, DSA, Full Stack Development and AIML" />
 
-  # 🏴‍☠️ Welcome to My Grand Line!
+<p align="center">
+  <a href="#featured"><strong>Featured projects</strong></a> &nbsp; · &nbsp;
+  <a href="#about">About me</a> &nbsp; · &nbsp;
+  <a href="#stack">Tech stack</a> &nbsp; · &nbsp;
+  <a href="#activity">Activity</a> &nbsp; · &nbsp;
+  <a href="https://github.com/RaviRNaidu?tab=repositories">All repos ↗</a>
+</p>
 
-  ### Software Engineering | DSA | Full Stack Development | AIML
+<a name="featured"></a>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=F5C96A&center=true&vCenter=true&width=650&lines=Strong+fundamentals.+Thoughtful+engineering.;Solving+problems+with+Data+Structures+%26+Algorithms.;Building+full-stack+applications.;Exploring+AI+%26+Machine+Learning.;Dream+big.+Build+better.+Keep+learning." alt="Animated introduction" />
+## 🏴‍☠️ Featured projects
 
-  [![GitHub](https://img.shields.io/badge/GitHub-RaviRNaidu-181717?style=for-the-badge&logo=github)](https://github.com/RaviRNaidu)
-  [![Repositories](https://img.shields.io/badge/Explore-My%20Projects-C69B3C?style=for-the-badge&logo=github&logoColor=black)](https://github.com/RaviRNaidu?tab=repositories)
-</div>
+<table>
+  <tr>
+    <td align="center" width="14%"><a href="https://github.com/RaviRNaidu/ClinicVoice"><img src="./profile-art/Grand-Line-ClinicVoice.svg" width="64" alt="ClinicVoice" /></a></td>
+    <td width="86%"><strong><a href="https://github.com/RaviRNaidu/ClinicVoice">ClinicVoice ↗</a></strong><br/>A Kannada and English voice receptionist for a clinic in Karnataka. It reads the appointment back before booking a token, and staff can pause calls or manage the queue.<br/><sub><strong>Pipecat · Sarvam AI · FastAPI · PostgreSQL</strong></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="14%"><a href="https://github.com/RaviRNaidu/cubeX"><img src="./profile-art/Grand-Line-cubeX.svg" width="64" alt="cubeX" /></a></td>
+    <td width="86%"><strong><a href="https://github.com/RaviRNaidu/cubeX">cubeX ↗</a></strong><br/>Scan a scrambled 3×3 cube and follow each turn in 3D. A C++ solver runs in the browser, where you can compare four search algorithms on the same scramble.<br/><sub><strong>C++17 · WebAssembly · Three.js · TypeScript</strong></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="14%"><a href="https://github.com/RaviRNaidu/SyncCanvas"><img src="./profile-art/Grand-Line-SyncCanvas.svg" width="64" alt="SyncCanvas" /></a></td>
+    <td width="86%"><strong><a href="https://github.com/RaviRNaidu/SyncCanvas">SyncCanvas ↗</a></strong><br/>Keep sketching when the Wi-Fi drops. The whiteboard merges edits when teammates reconnect, and the team can turn sticky notes into a roadmap or restore an earlier version.<br/><sub><strong>React Flow · Yjs · Hocuspocus · Redis</strong></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="14%"><a href="https://github.com/RaviRNaidu/TraceHub"><img src="./profile-art/Grand-Line-TraceHub.svg" width="64" alt="TraceHub" /></a></td>
+    <td width="86%"><strong><a href="https://github.com/RaviRNaidu/TraceHub">TraceHub ↗</a></strong><br/>Ask a question across source code, docs and incident reports. TraceHub combines keyword and vector search, checks citations and declines to answer when the evidence is weak.<br/><sub><strong>FastAPI · pgvector · Gemini · MiniLM · Groq</strong></sub></td>
+  </tr>
+</table>
 
----
+<img src="./profile-art/Grand-Line-rule.svg" width="100%" alt="" />
 
-## 🧭 The Captain's Log — About Me
+<a name="about"></a>
+
+## 🧭 The captain’s log · About me
 
 Hey! I'm **Ravi R Naidu**, an Information Science Engineering student at **RV College of Engineering, Bengaluru**.
 
@@ -40,120 +63,90 @@ I'm interested in how software works beneath the surface — from designing effi
 | ⚙️ Backend | Node.js, Express, REST APIs, authentication, databases |
 | 🤖 AIML | Python, data processing, machine learning and model development |
 
----
+<img src="./profile-art/Grand-Line-rule.svg" width="100%" alt="" />
 
-## 🛠️ The Arsenal — Skills & Technologies
+<a name="stack"></a>
 
-### ⚔️ Programming Languages
+## 🛠️ The arsenal
 
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-</p>
+<img src="./profile-art/Grand-Line-tools.svg" width="100%" alt="C++, Python, TypeScript, React, Node.js, FastAPI, PostgreSQL and Docker" />
 
-### 🧠 Computer Science & Design
+| Area | Tools and techniques |
+| --- | --- |
+| **Languages** | C, C++17, Python, JavaScript, TypeScript, PHP, SQL |
+| **CS & design** | Data Structures & Algorithms, OOP, Low-Level Design, backend engineering |
+| **Frontend** | React, HTML5, CSS3, Tailwind CSS, Bootstrap, Vite, React Flow, Three.js |
+| **Backend** | Node.js, Express.js, FastAPI, Uvicorn, REST APIs, JWT, role-based access control |
+| **Data** | PostgreSQL, pgvector, Redis, MySQL, MongoDB, IndexedDB, Psycopg, Alembic |
+| **AI & ML** | NumPy, pandas, scikit-learn, Gemini, Groq, Sarvam AI, Sentence Transformers |
+| **Development** | Git, GitHub, VS Code, npm, uv, Docker, Docker Compose, GNU Make, GitHub Actions, Vercel, Netlify |
 
-<p>
-  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-8B2635?style=for-the-badge" alt="DSA" />
-  <img src="https://img.shields.io/badge/OOP-C69B3C?style=for-the-badge&logoColor=black" alt="OOP" />
-  <img src="https://img.shields.io/badge/Low%20Level%20Design-35121D?style=for-the-badge" alt="Low Level Design" />
-  <img src="https://img.shields.io/badge/Backend%20Engineering-20232A?style=for-the-badge" alt="Backend Engineering" />
-</p>
+<details>
+<summary><strong>Explore the stack behind each featured project</strong></summary>
 
-### 🌐 Frontend Development
+#### 🎙️ [ClinicVoice](https://github.com/RaviRNaidu/ClinicVoice)
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-</p>
+- **Voice calls** · Pipecat, Exotel, WebSockets, WebRTC, Daily, Sarvam speech recognition and synthesis, Groq and Sarvam language models.
+- **Booking and dashboard** · Python, FastAPI, Uvicorn, PostgreSQL, Psycopg, Alembic, React, Vite.
+- **Development and checks** · uv, Node.js, npm, Docker Compose, pytest, PowerShell.
 
-### ⚙️ Backend & Databases
+#### 🧊 [cubeX](https://github.com/RaviRNaidu/cubeX)
 
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-</p>
+- **Engine** · C++17, WebAssembly, Emscripten, Embind, Web Workers, GNU Make, MinGW.
+- **Viewer and controls** · React, TypeScript, Three.js, Vite, browser camera and speech synthesis.
+- **Search** · BFS, iterative deepening DFS, IDA\* and Kociemba’s two-phase algorithm.
+- **Build and browser checks** · Node.js, npm, Bash, Playwright, Chrome, Vercel.
 
-### 🤖 AI & Machine Learning
+#### 🖍️ [SyncCanvas](https://github.com/RaviRNaidu/SyncCanvas)
 
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-</p>
+- **Canvas and sync** · React, React Flow, TypeScript, Vite, Yjs, IndexedDB, Hocuspocus, WebSockets, Redis Pub/Sub.
+- **API and storage** · Node.js, Express, REST, JWT, role-based access control, PostgreSQL, pgvector, HNSW.
+- **Copilot and development** · Gemini embeddings, Groq, npm workspaces, Docker Compose.
 
-### 🔧 Developer Tools
+#### 🔎 [TraceHub](https://github.com/RaviRNaidu/TraceHub)
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
-</p>
+- **Retrieval** · Python, FastAPI, Psycopg, PostgreSQL full-text search, GIN, pgvector, HNSW, reciprocal rank fusion.
+- **Models** · Google AI Studio, Gemini embeddings, Sentence Transformers, MiniLM cross-encoder, Groq Cloud, GPT-OSS, server-sent events.
+- **UI and evaluation** · React, TypeScript, Tailwind CSS, Vite, Ragas, DeepEval, pytest, Ruff, GitHub Actions.
+- **Build** · Docker Compose, Make, uv, Node.js, npm.
 
----
+</details>
 
-## 🚀 The Treasure Chest — Featured Projects
+### 🗺️ More projects
 
-A selection of projects across software development, algorithms and AI/ML. See my [complete repository list](https://github.com/RaviRNaidu?tab=repositories) for more.
+| Project | What I built |
+| --- | --- |
+| 🔗 **ReliGraph** | A graph of service dependencies that shows how one failure can spread across a system. |
+| 🩺 **AI-Based Oral Cancer Detection** | A model that estimates recurrence risk from structured data. Image-based lesion detection is planned. |
+| 🏫 **FixMyCampus** | A workflow for students to report campus issues and for staff and administrators to track them through resolution. |
+| 🌱 **Agricultural Subsidy Leakage Detection** | A college hackathon project that uses machine learning to flag possible discrepancies in subsidy distribution. |
+| 🖥️ **OS File System & Lock Synchronization Dashboard** | An interactive view of file operations and how locks coordinate concurrent access. |
+| 🧭 **Smart Campus Route Planner** | A campus navigation tool that finds routes using Dijkstra’s algorithm and A\*. |
 
-### 🔗 ReliGraph
-**Graph-Based Microservice Dependency Failure & Blast Radius Analysis Platform**
+<p align="center"><a href="https://github.com/RaviRNaidu?tab=repositories"><strong>View all my repositories ↗</strong></a></p>
 
-- Models dependencies between interconnected microservices.
-- Analyzes potential failure propagation and blast radius using graph-based techniques.
+<img src="./profile-art/Grand-Line-rule.svg" width="100%" alt="" />
 
-### 🩺 AI-Based Oral Cancer Detection
-**Lesion Detection & Recurrence Risk Prediction**
+## 📚 Navigation log · What I'm learning
 
-- Machine learning-based oral cancer diagnosis and recurrence-risk analysis.
-- Combines structured-data prediction with a planned image-based lesion-detection module.
+### Backend Engineering from First Principles
 
-### 🏫 FixMyCampus
-**Full-Stack Campus Issue Management Platform**
+I’m learning how a request travels from the browser to the server, how the server decides who can access what, and what happens when two requests try to update the same record.
 
-- Role-based platform for students, administrators and staff.
-- Supports campus issue reporting and resolution workflows.
+[▶ Explore the Backend Engineering playlist](https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1)
 
-### 🖥️ OS File System & Lock Synchronization Dashboard
-**Operating Systems Concepts Visualization**
+<a name="activity"></a>
 
-- Interactive dashboard demonstrating file-system operations and synchronization concepts.
+## 📊 GitHub statistics
 
-### 🧭 Smart Campus Route Planner
-**Graph Algorithms in Navigation**
-
-- Applies shortest-path algorithms such as Dijkstra's and A* to route planning.
-
-<div align="center">
-  <a href="https://github.com/RaviRNaidu?tab=repositories">
-    <img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-C69B3C?style=for-the-badge&logo=github&logoColor=black" alt="View all repositories" />
-  </a>
-</div>
-
----
-
-## 📊 My Journey — GitHub Statistics
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RaviRNaidu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F5C96A&icon_color=8B2635&text_color=FFFFFF" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaviRNaidu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=F5C96A&text_color=FFFFFF" alt="Most used languages" />
+<p align="center">
+  <a href="https://github.com/RaviRNaidu"><img width="53%" src="https://github-readme-stats.vercel.app/api?username=RaviRNaidu&amp;show_icons=true&amp;hide_border=true&amp;bg_color=051C32&amp;title_color=FFDA74&amp;icon_color=6CE9DC&amp;text_color=FFFFFF" alt="Ravi’s GitHub statistics" /></a>
+  <a href="https://github.com/RaviRNaidu?tab=repositories"><img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaviRNaidu&amp;layout=compact&amp;hide_border=true&amp;bg_color=051C32&amp;title_color=FFDA74&amp;text_color=FFFFFF" alt="Most used languages" /></a>
   <br />
-  <img src="https://streak-stats.demolab.com?user=RaviRNaidu&theme=tokyonight&hide_border=true&background=0D1117&ring=C69B3C&fire=8B2635&currStreakLabel=F5C96A" alt="GitHub streak statistics" />
-</div>
+  <a href="https://github.com/RaviRNaidu"><img width="72%" src="https://streak-stats.demolab.com?user=RaviRNaidu&amp;hide_border=true&amp;background=051C32&amp;ring=FFDA74&amp;fire=FF8546&amp;currStreakLabel=FFDA74&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=6CE9DC&amp;dates=EAEAF0" alt="GitHub streak statistics" /></a>
+</p>
 
----
-
-## 🐍 My Contribution Journey
+### 🐍 My Contribution Journey
 
 <div align="center">
   <picture>
@@ -172,20 +165,18 @@ A selection of projects across software development, algorithms and AI/ML. See m
   </picture>
 </div>
 
----
+<img src="./profile-art/Grand-Line-rule.svg" width="100%" alt="" />
 
-## 🤝 Join My Crew
+<h2 align="center">🤝 Join my crew</h2>
 
-Always interested in learning, building interesting projects and connecting with fellow developers.
+<p align="center">
+  I’m always up for building something interesting with other developers.<br/>
+  <a href="https://github.com/RaviRNaidu"><strong>Find me on GitHub</strong></a> &nbsp; · &nbsp; <a href="#top">Back to top ↑</a>
+</p>
 
-<div align="center">
-  <a href="https://github.com/RaviRNaidu">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20My%20Journey-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
-  </a>
-  <br /><br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D18,45:35121D,100:C69B3C&height=120&section=footer&animation=fadeIn" width="100%" alt="Footer banner" />
+<p align="center">
+  <strong>⚓ THE JOURNEY TO BECOME A BETTER ENGINEER HAS JUST BEGUN.</strong><br/>
+  <em>“A man's dream will never die!”</em> — Marshall D. Teach
+</p>
 
-  **⚓ THE JOURNEY TO BECOME A BETTER ENGINEER HAS JUST BEGUN.**
-
-  *“A man's dream will never die!”* — Marshall D. Teach
-</div>
+<img src="./profile-art/Grand-Line-rule.svg" width="100%" alt="" />
